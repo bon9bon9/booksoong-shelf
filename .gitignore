@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# 실행 중에만 생기는 파일 — 알라딘에서 받아 온 원본 표지·책등과 보기전용 인라인 캐시
+data/aladin/
+data/inline/
+data/aladin_cache.json
